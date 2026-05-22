@@ -1,0 +1,21 @@
+match_id,team_1,team_2,winner,runs,wickets,player_of_match,stadium,date
+1,CSK,MI,CSK,185,6,MS Dhoni,Wankhede,2025-04-10
+2,RCB,KKR,RCB,210,4,Virat Kohli,Chinnaswamy,2025-04-12
+3,RR,DC,RR,175,5,Sanju Samson,Jaipur,2025-04-13
+4,GT,PBKS,GT,198,7,Shubman Gill,Ahmedabad,2025-04-15
+5,LSG,SRH,SRH,201,3,Travis Head,Hyderabad,2025-04-16
+6,CSK,RCB,CSK,189,5,Ruturaj Gaikwad,Chepauk,2025-04-17
+7,MI,KKR,MI,215,4,Rohit Sharma,Mumbai,2025-04-18
+8,RR,GT,GT,170,8,Rashid Khan,Ahmedabad,2025-04-19
+9,PBKS,DC,DC,192,5,Rishabh Pant,Delhi,2025-04-20
+10,LSG,CSK,CSK,200,6,Jadeja,Lucknow,2025-04-21
+11,RCB,MI,RCB,222,4,Faf du Plessis,Bangalore,2025-04-22
+12,KKR,SRH,SRH,205,3,Pat Cummins,Kolkata,2025-04-23
+13,GT,CSK,CSK,188,5,MS Dhoni,Ahmedabad,2025-04-24
+14,RR,MI,MI,210,4,Suryakumar Yadav,Jaipur,2025-04-25
+15,PBKS,RCB,RCB,195,6,Virat Kohli,Mohali,2025-04-26
+16,DC,LSG,LSG,180,5,Nicholas Pooran,Delhi,2025-04-27
+17,SRH,GT,SRH,220,2,Abhishek Sharma,Hyderabad,2025-04-28
+18,KKR,CSK,CSK,190,4,MS Dhoni,Kolkata,2025-04-29
+19,MI,PBKS,MI,214,3,Hardik Pandya,Mumbai,2025-04-30
+20,RCB,RR,RR,199,5,Yashasvi Jaiswal,Bangalore,2025-05-01
